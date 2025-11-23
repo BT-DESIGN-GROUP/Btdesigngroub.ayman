@@ -11,7 +11,13 @@ import {
   Phone,
   MapPin,
   Linkedin,
-  CheckCircle2
+  CheckCircle2,
+  ClipboardList,
+  Map,
+  Calendar,
+  FileCheck,
+  Headphones,
+  Construction
 } from "lucide-react";
 import { APP_LOGO } from "@/const";
 
@@ -26,6 +32,7 @@ export default function Home() {
           </div>
           <nav className="hidden md:flex gap-6">
             <a href="#services" className="text-sm font-medium hover:text-primary transition-colors">الخدمات</a>
+            <a href="#infrastructure" className="text-sm font-medium hover:text-primary transition-colors">البنية التحتية</a>
             <a href="#software" className="text-sm font-medium hover:text-primary transition-colors">البرامج</a>
             <a href="#features" className="text-sm font-medium hover:text-primary transition-colors">المميزات</a>
             <a href="#contact" className="text-sm font-medium hover:text-primary transition-colors">اتصل بنا</a>
@@ -150,6 +157,91 @@ export default function Home() {
                 <h3 className="text-xl font-bold">الديكور الداخلي والخارجي</h3>
                 <p className="text-muted-foreground">
                   تصاميم ديكور عصرية باستخدام 3Ds MAX و Vray
+                </p>
+              </CardContent>
+            </Card>
+          </div>
+        </div>
+      </section>
+
+      {/* Infrastructure Services Section */}
+      <section id="infrastructure" className="py-20">
+        <div className="container">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl md:text-4xl font-bold mb-4 text-primary">خدمات أعمال البنية التحتية</h2>
+            <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+              حلول متكاملة لإدارة وتنفيذ مشاريع البنية التحتية
+            </p>
+          </div>
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <Card className="hover:shadow-lg transition-shadow border-primary/20">
+              <CardContent className="p-6 space-y-4">
+                <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center">
+                  <ClipboardList className="w-6 h-6 text-primary" />
+                </div>
+                <h3 className="text-xl font-bold">حصر أعمال</h3>
+                <p className="text-muted-foreground">
+                  حصر دقيق للكميات والأعمال المنفذة في مشاريع البنية التحتية بمعايير احترافية
+                </p>
+              </CardContent>
+            </Card>
+
+            <Card className="hover:shadow-lg transition-shadow border-primary/20">
+              <CardContent className="p-6 space-y-4">
+                <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center">
+                  <Map className="w-6 h-6 text-primary" />
+                </div>
+                <h3 className="text-xl font-bold">GIS</h3>
+                <p className="text-muted-foreground">
+                  نظم المعلومات الجغرافية لتحليل وإدارة البيانات المكانية للمشاريع
+                </p>
+              </CardContent>
+            </Card>
+
+            <Card className="hover:shadow-lg transition-shadow border-primary/20">
+              <CardContent className="p-6 space-y-4">
+                <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center">
+                  <Calendar className="w-6 h-6 text-primary" />
+                </div>
+                <h3 className="text-xl font-bold">جداول زمنية وتخطيط</h3>
+                <p className="text-muted-foreground">
+                  إعداد جداول زمنية تفصيلية وتخطيط محكم لتنفيذ المشاريع بكفاءة
+                </p>
+              </CardContent>
+            </Card>
+
+            <Card className="hover:shadow-lg transition-shadow border-primary/20">
+              <CardContent className="p-6 space-y-4">
+                <div className="w-12 h-12 rounded-lg bg-accent/10 flex items-center justify-center">
+                  <FileCheck className="w-6 h-6 text-accent" />
+                </div>
+                <h3 className="text-xl font-bold">مستخلصات</h3>
+                <p className="text-muted-foreground">
+                  إعداد مستخلصات الأعمال المنفذة بدقة وشفافية عالية
+                </p>
+              </CardContent>
+            </Card>
+
+            <Card className="hover:shadow-lg transition-shadow border-primary/20">
+              <CardContent className="p-6 space-y-4">
+                <div className="w-12 h-12 rounded-lg bg-accent/10 flex items-center justify-center">
+                  <Headphones className="w-6 h-6 text-accent" />
+                </div>
+                <h3 className="text-xl font-bold">دعم فني وتقني</h3>
+                <p className="text-muted-foreground">
+                  دعم فني متخصص واستشارات تقنية لمشاريع البنية التحتية
+                </p>
+              </CardContent>
+            </Card>
+
+            <Card className="hover:shadow-lg transition-shadow border-primary/20">
+              <CardContent className="p-6 space-y-4">
+                <div className="w-12 h-12 rounded-lg bg-accent/10 flex items-center justify-center">
+                  <Construction className="w-6 h-6 text-accent" />
+                </div>
+                <h3 className="text-xl font-bold">As Built</h3>
+                <p className="text-muted-foreground">
+                  إعداد رسومات As Built دقيقة توثق الوضع الفعلي للمنشآت بعد التنفيذ
                 </p>
               </CardContent>
             </Card>
