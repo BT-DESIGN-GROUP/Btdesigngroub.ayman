@@ -327,6 +327,15 @@ export default function Home() {
                       </p>
                     </div>
                   </div>
+                  <div className="flex items-start gap-3">
+                    <CheckCircle2 className="w-5 h-5 text-accent mt-1 flex-shrink-0" />
+                    <div>
+                      <h4 className="font-bold">ArcGIS</h4>
+                      <p className="text-sm text-secondary-foreground/80">
+                        نظم المعلومات الجغرافية لتحليل وإدارة البيانات المكانية لمشاريع البنية التحتية
+                      </p>
+                    </div>
+                  </div>
                 </div>
               </CardContent>
             </Card>
@@ -398,18 +407,27 @@ export default function Home() {
               نلتزم بأعلى المعايير الهندسية العالمية
             </p>
           </div>
-          <div className="flex flex-wrap justify-center gap-6">
-            <div className="px-8 py-4 bg-primary/10 rounded-lg border-2 border-primary">
-              <span className="text-2xl font-bold text-primary">SBC</span>
+          <div className="flex flex-wrap justify-center gap-4">
+            <div className="px-6 py-3 bg-primary/10 rounded-lg border-2 border-primary">
+              <span className="text-xl font-bold text-primary">SBC</span>
             </div>
-            <div className="px-8 py-4 bg-primary/10 rounded-lg border-2 border-primary">
-              <span className="text-2xl font-bold text-primary">ACI</span>
+            <div className="px-6 py-3 bg-primary/10 rounded-lg border-2 border-primary">
+              <span className="text-xl font-bold text-primary">ACI</span>
             </div>
-            <div className="px-8 py-4 bg-primary/10 rounded-lg border-2 border-primary">
-              <span className="text-2xl font-bold text-primary">BS</span>
+            <div className="px-6 py-3 bg-primary/10 rounded-lg border-2 border-primary">
+              <span className="text-xl font-bold text-primary">BS</span>
             </div>
-            <div className="px-8 py-4 bg-primary/10 rounded-lg border-2 border-primary">
-              <span className="text-2xl font-bold text-primary">المعايير الهندسية</span>
+            <div className="px-6 py-3 bg-accent/10 rounded-lg border-2 border-accent">
+              <span className="text-xl font-bold text-accent">مواصفات NWC</span>
+            </div>
+            <div className="px-6 py-3 bg-accent/10 rounded-lg border-2 border-accent">
+              <span className="text-xl font-bold text-accent">كود الطرق السعودي</span>
+            </div>
+            <div className="px-6 py-3 bg-accent/10 rounded-lg border-2 border-accent">
+              <span className="text-xl font-bold text-accent">مواصفات الأمانات</span>
+            </div>
+            <div className="px-6 py-3 bg-accent/10 rounded-lg border-2 border-accent">
+              <span className="text-xl font-bold text-accent">كود البنية التحتية</span>
             </div>
           </div>
         </div>
