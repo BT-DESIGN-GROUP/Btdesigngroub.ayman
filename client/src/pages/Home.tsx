@@ -174,7 +174,10 @@ export default function Home() {
             </p>
           </div>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-            <Card className="hover:shadow-lg transition-shadow border-primary/20">
+            <Card className="hover:shadow-lg transition-shadow border-primary/20 overflow-hidden">
+              <div className="relative h-48 overflow-hidden">
+                <img src="/infrastructure-boq.jpg" alt="حصر أعمال" className="w-full h-full object-cover" />
+              </div>
               <CardContent className="p-6 space-y-4">
                 <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center">
                   <ClipboardList className="w-6 h-6 text-primary" />
@@ -186,19 +189,25 @@ export default function Home() {
               </CardContent>
             </Card>
 
-            <Card className="hover:shadow-lg transition-shadow border-primary/20">
+            <Card className="hover:shadow-lg transition-shadow border-primary/20 overflow-hidden">
+              <div className="relative h-48 overflow-hidden">
+                <img src="/infrastructure-gis.jpg" alt="GIS & KMZ" className="w-full h-full object-cover" />
+              </div>
               <CardContent className="p-6 space-y-4">
                 <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center">
                   <Map className="w-6 h-6 text-primary" />
                 </div>
-                <h3 className="text-xl font-bold">GIS</h3>
+                <h3 className="text-xl font-bold">GIS & KMZ</h3>
                 <p className="text-muted-foreground">
                   نظم المعلومات الجغرافية لتحليل وإدارة البيانات المكانية للمشاريع
                 </p>
               </CardContent>
             </Card>
 
-            <Card className="hover:shadow-lg transition-shadow border-primary/20">
+            <Card className="hover:shadow-lg transition-shadow border-primary/20 overflow-hidden">
+              <div className="relative h-48 overflow-hidden">
+                <img src="/infrastructure-schedule.jpg" alt="جداول زمنية وتخطيط" className="w-full h-full object-cover" />
+              </div>
               <CardContent className="p-6 space-y-4">
                 <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center">
                   <Calendar className="w-6 h-6 text-primary" />
@@ -210,7 +219,10 @@ export default function Home() {
               </CardContent>
             </Card>
 
-            <Card className="hover:shadow-lg transition-shadow border-primary/20">
+            <Card className="hover:shadow-lg transition-shadow border-primary/20 overflow-hidden">
+              <div className="relative h-48 overflow-hidden">
+                <img src="/infrastructure-payment.jpg" alt="مستخلصات" className="w-full h-full object-cover" />
+              </div>
               <CardContent className="p-6 space-y-4">
                 <div className="w-12 h-12 rounded-lg bg-accent/10 flex items-center justify-center">
                   <FileCheck className="w-6 h-6 text-accent" />
@@ -222,7 +234,10 @@ export default function Home() {
               </CardContent>
             </Card>
 
-            <Card className="hover:shadow-lg transition-shadow border-primary/20">
+            <Card className="hover:shadow-lg transition-shadow border-primary/20 overflow-hidden">
+              <div className="relative h-48 overflow-hidden">
+                <img src="/infrastructure-support.jpg" alt="دعم فني وتقني" className="w-full h-full object-cover" />
+              </div>
               <CardContent className="p-6 space-y-4">
                 <div className="w-12 h-12 rounded-lg bg-accent/10 flex items-center justify-center">
                   <Headphones className="w-6 h-6 text-accent" />
@@ -234,7 +249,10 @@ export default function Home() {
               </CardContent>
             </Card>
 
-            <Card className="hover:shadow-lg transition-shadow border-primary/20">
+            <Card className="hover:shadow-lg transition-shadow border-primary/20 overflow-hidden">
+              <div className="relative h-48 overflow-hidden">
+                <img src="/infrastructure-asbuilt.jpg" alt="As Built" className="w-full h-full object-cover" />
+              </div>
               <CardContent className="p-6 space-y-4">
                 <div className="w-12 h-12 rounded-lg bg-accent/10 flex items-center justify-center">
                   <Construction className="w-6 h-6 text-accent" />
